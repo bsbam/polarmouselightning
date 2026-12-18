@@ -1,5 +1,7 @@
 # PolarMouseLightning
 
+> This is an independent project. It is not affiliated with or endorsed by the WLED project.
+
 This project provides WLED lighting control for a Polar Mouse Droid. It lets the operator select lighting presets on the droid using the FlySky FS-G7P+ remote control or other transmitter.
 
 An ESP8266 WLED usermod that selects WLED presets 1–5 from a single RC receiver PWM channel. The input is GPIO14 (D5 on common NodeMCU boards). If valid pulses stop for 500 ms, the usermod selects preset 1.
@@ -91,4 +93,5 @@ If nothing changes, check the selected channel, common ground, PWM output mode, 
 If you enjoy this project, you can [buy me a coffee](https://buymeacoffee.com/wildben).
 
 <a href="https://buymeacoffee.com/wildben"><img src="bmc_qr.png" alt="Buy me a coffee QR code" width="150"></a>
+
 
