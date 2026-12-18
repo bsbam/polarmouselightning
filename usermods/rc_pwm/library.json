@@ -1,0 +1,8 @@
+{
+  "name": "rc_pwm",
+  "version": "1.0.0",
+  "description": "FS RC PWM input for WLED preset control",
+  "build": {
+    "libArchive": false
+  }
+}
